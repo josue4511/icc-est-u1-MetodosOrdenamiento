@@ -1,5 +1,6 @@
 public class App {
     public static void main(String[] args) {
+        System.out.println("Estudiante: Josue Calle");
         int[] numeros = {10, 0, -5, 5, 12, 2};
 
         SortBubble sort = new SortBubble();
